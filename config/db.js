@@ -12,7 +12,7 @@ const mongoose = require("mongoose");
 const connectDB = async () => {
   try {
     // Continue using your local database until migration is complete
-    await mongoose.connect(process.env.MONGO_URI_ATLAS);
+    await mongoose.connect(process.env.MONGO_URI);
 
     console.log("MongoDB Connected Successfully");
     console.log("Database:", mongoose.connection.name);

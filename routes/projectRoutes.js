@@ -10,7 +10,7 @@ const {
   deleteProject,
 } = require("../controllers/projectController");
 
-const { protect } = require("../middleware/authMiddleware");
+const { protect } = require("../middleware/authmiddleware");
 
 // Public routes
 router.get("/", getProjects);

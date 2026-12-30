@@ -1,6 +1,6 @@
 
 const jwt = require("jsonwebtoken");
-const Admin = require("../modules/Admin");
+const Admin = require("../modules/admin");
 
 const protect = async (req, res, next) => {
   try {
