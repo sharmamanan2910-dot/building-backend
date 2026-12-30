@@ -7,7 +7,7 @@ const {
   updateSettings,
 } = require("../controllers/settingsController");
 
-require("../middleware/authmiddleware");
+const { protect } = require("../middleware/authmiddleware");
 
 // Public: Read company information
 router.get("/", getSettings);
